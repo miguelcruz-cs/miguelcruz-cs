@@ -50,4 +50,4 @@ A decade across frontline support, QA and enablement means I've worked in a lot 
 
 ### 📫 Reach me
 
-[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/miguelangelpcruz/) · English / Español
+[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/mpascualcruz/) · English / Español

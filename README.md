@@ -35,13 +35,14 @@ A decade across frontline support, QA and enablement means I've worked in a lot 
 
 | Area | Tools I work with |
 |---|---|
-| **Support & CX** | HubSpot · Linear · Slack · Loom |
+| **Support platforms** | Zendesk · Zendesk QA · Pylon · Plain · HubSpot |
+| **Collaboration** | Slack · Linear · GitHub · Loom · Google Workspace (Gmail, Docs, Slides) |
 | **Technical troubleshooting** | REST APIs & webhooks · cURL · Datadog |
-| **Identity & integrations** | SSO / SCIM · Microsoft Entra ID · Google Workspace · HRIS integrations (Workday) |
+| **Identity & integrations** | SSO / SCIM setup and troubleshooting (Microsoft Entra ID, Google) · HRIS integrations (Workday) |
 | **Data & reporting** | Excel / Google Sheets (trackers, scorecards, reporting) |
-| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva · Lucidchart |
-| **Automation & AI** | Claude · ChatGPT · NotebookLM · Make · Zapier · Retool · Airtable |
-| **Building (with AI)** | Lovable · GitHub · Vercel · Supabase · PostHog |
+| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva (presentations & slides) · Lucidchart |
+| **Automation & AI** | Claude · ChatGPT · NotebookLM · Granola · Wispr Flow · Make · Zapier · Retool · Airtable |
+| **Building (with AI)** | Lovable · Vercel · Supabase · PostHog |
 
 **AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself. I also build small web apps by directing AI, including my portfolio site (mpascualcruz.com) and a personal study hub.
 

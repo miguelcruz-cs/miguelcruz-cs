@@ -29,7 +29,19 @@ The five are designed as one connected system: QA catches failures → the KB ge
 - **Support operations:** triage and escalation design, process mapping, KB governance
 - **AI in support:** agent scoping, knowledge architecture, evaluating AI with the same bar as humans
 
-**Tools:** Notion · Google Sheets · Scribe · Loom · Canva · ElevenLabs · Claude · React + Vite (my own study tools)
+### 🛠️ Toolkit
+
+| Area | Tools I work with |
+|---|---|
+| **Support & CX** | HubSpot · Linear · Slack · Loom · Jam |
+| **Technical troubleshooting** | Chrome DevTools · Postman · cURL · REST APIs & webhooks · Datadog · Sentry |
+| **Identity & integrations** | SSO / SCIM · Microsoft Entra ID · Google Workspace · HRIS integrations (Workday) |
+| **Data & reporting** | Power BI · Looker Studio · Excel / Google Sheets |
+| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva · Lucidchart · Figma |
+| **Automation & AI** | Claude · ChatGPT · NotebookLM · Make · Zapier · Retool · Airtable |
+| **Building** | GitHub · React + Vite · Supabase · Vercel · Lovable · PostHog |
+
+**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself.
 
 ---
 

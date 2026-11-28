@@ -29,7 +29,22 @@ The five are designed as one connected system: QA catches failures → the KB ge
 - **Support operations:** triage and escalation design, process mapping, KB governance
 - **AI in support:** agent scoping, knowledge architecture, evaluating AI with the same bar as humans
 
-**Tools:** Notion · Google Sheets · Scribe · Loom · Canva · ElevenLabs · Claude · React + Vite (my own study tools)
+### 🛠️ Toolkit
+
+A decade across frontline support, QA and enablement means I've worked in a lot of support stacks and pick up new tools quickly. These are the ones I use most today:
+
+| Area | Tools I work with |
+|---|---|
+| **Support platforms** | Zendesk · Zendesk QA · Pylon · Plain · HubSpot |
+| **Collaboration** | Slack · Linear · GitHub · Loom · Google Workspace (Gmail, Docs, Slides) |
+| **Technical troubleshooting** | REST APIs & webhooks · cURL · Datadog |
+| **Identity & integrations** | SSO / SCIM setup and troubleshooting (Microsoft Entra ID, Google) · HRIS integrations (Workday) |
+| **Data & reporting** | Excel / Google Sheets (trackers, scorecards, reporting) |
+| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva (presentations & slides) · Lucidchart |
+| **Automation & AI** | Claude · ChatGPT · NotebookLM · Granola · Wispr Flow · Make · Zapier · Retool · Airtable |
+| **Building (with AI)** | Lovable · Vercel · Supabase · PostHog |
+
+**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself. I also build small web apps by directing AI, including my portfolio site (mpascualcruz.com) and a personal study hub.
 
 ---
 

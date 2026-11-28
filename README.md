@@ -33,15 +33,15 @@ The five are designed as one connected system: QA catches failures → the KB ge
 
 | Area | Tools I work with |
 |---|---|
-| **Support & CX** | HubSpot · Linear · Slack · Loom · Jam |
-| **Technical troubleshooting** | Chrome DevTools · Postman · cURL · REST APIs & webhooks · Datadog · Sentry |
+| **Support & CX** | HubSpot · Linear · Slack · Loom |
+| **Technical troubleshooting** | REST APIs & webhooks · cURL · Datadog |
 | **Identity & integrations** | SSO / SCIM · Microsoft Entra ID · Google Workspace · HRIS integrations (Workday) |
 | **Data & reporting** | Power BI · Looker Studio · Excel / Google Sheets |
-| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva · Lucidchart · Figma |
+| **Knowledge & enablement** | Notion · Scribe · Descript · ElevenLabs · Canva · Lucidchart |
 | **Automation & AI** | Claude · ChatGPT · NotebookLM · Make · Zapier · Retool · Airtable |
-| **Building** | GitHub · React + Vite · Supabase · Vercel · Lovable · PostHog |
+| **Building (with AI)** | Lovable · GitHub · Vercel · Supabase · PostHog |
 
-**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself.
+**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself. I also build small web apps by directing AI: this portfolio, a personal study hub, and a Quebec take-home pay calculator.
 
 ---
 

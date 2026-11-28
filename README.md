@@ -41,7 +41,7 @@ The five are designed as one connected system: QA catches failures → the KB ge
 | **Automation & AI** | Claude · ChatGPT · NotebookLM · Make · Zapier · Retool · Airtable |
 | **Building (with AI)** | Lovable · GitHub · Vercel · Supabase · PostHog |
 
-**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself. I also build small web apps by directing AI: this portfolio, a personal study hub, and a Quebec take-home pay calculator.
+**AI-assisted by default:** I use AI to write and check SQL queries, Datadog log searches, and API and webhook tests, then verify the results myself. I also build small web apps by directing AI: my portfolio site (mpascualcruz.com), a personal study hub, and a Quebec take-home pay calculator.
 
 ---
 
